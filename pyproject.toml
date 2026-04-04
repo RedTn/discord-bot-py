@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "discord-bot-py"
+version = "0.1.0"
+description = "Personal Discord bot rewritten in Python using discord.py"
+authors = []
+readme = "README.md"
+packages = [{ include = "bot" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+"discord.py" = "^2.4"
+aiohttp = "^3.9"
+python-dotenv = "^1.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-asyncio = "^0.24"
+dpytest = "^0.7"
+aioresponses = "^0.7"
+black = "^24.0"
+flake8 = "^7.0"
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
