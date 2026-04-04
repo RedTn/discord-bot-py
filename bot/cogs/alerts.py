@@ -63,9 +63,7 @@ class AlertsCog(commands.Cog):
                 continue
 
             online_ids = {
-                str(m.id)
-                for m in guild.members
-                if m.status != discord.Status.offline
+                str(m.id) for m in guild.members if m.status != discord.Status.offline
             }
 
             if all(pid in online_ids for pid in watch["player_ids"]):

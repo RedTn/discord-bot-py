@@ -55,9 +55,7 @@ class TestStockAPIClient:
         with aioresponses() as m:
             m.get(
                 AV_URL,
-                payload={
-                    "Time Series (Daily)": {"2024-01-01": {"1. open": "150"}}
-                },
+                payload={"Time Series (Daily)": {"2024-01-01": {"1. open": "150"}}},
             )
             result = await client.fetch_daily("AAPL")
             assert "2024-01-01" in result
@@ -69,9 +67,7 @@ class TestStockAPIClient:
             m.get(
                 AV_URL,
                 payload={
-                    "Time Series (5min)": {
-                        "2024-01-01 10:00:00": {"1. open": "150"}
-                    }
+                    "Time Series (5min)": {"2024-01-01 10:00:00": {"1. open": "150"}}
                 },
             )
             result = await client.fetch_intraday("AAPL")
