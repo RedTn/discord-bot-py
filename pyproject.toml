@@ -19,10 +19,15 @@ dpytest = "^0.7"
 aioresponses = "^0.7"
 black = "^24.0"
 flake8 = "^7.0"
+isort = "^8.0.1"
+pre-commit = "^4.5.1"
 
 [tool.black]
 line-length = 88
 target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

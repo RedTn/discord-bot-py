@@ -1,5 +1,7 @@
-import pytest
 from unittest.mock import AsyncMock, MagicMock
+
+import pytest
+
 from bot.cogs.moderation import ModerationCog
 from bot.state.muted import MutedState
 

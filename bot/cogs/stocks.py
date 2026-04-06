@@ -1,9 +1,8 @@
-import urllib.parse
 import json
+import urllib.parse
 
 import discord
 from discord.ext import commands
-
 
 QUICKCHART_BASE = "https://quickchart.io/chart"
 

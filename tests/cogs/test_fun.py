@@ -1,5 +1,7 @@
-import pytest
 from unittest.mock import AsyncMock, MagicMock
+
+import pytest
+
 from bot.cogs.fun import FunCog, match_phrase
 from bot.state.muted import MutedState
 

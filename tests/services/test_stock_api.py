@@ -1,6 +1,8 @@
 import re
+
 import pytest
 from aioresponses import aioresponses
+
 from bot.services.stock_api import StockAPIClient
 
 AV_URL = re.compile(r"^https://www\.alphavantage\.co/query\?.*$")

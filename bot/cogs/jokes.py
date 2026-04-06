@@ -1,6 +1,6 @@
 from discord.ext import commands
 
-from bot.services.joke_api import fetch_random_joke, fetch_dark_joke
+from bot.services.joke_api import fetch_dark_joke, fetch_random_joke
 
 
 class JokesCog(commands.Cog):

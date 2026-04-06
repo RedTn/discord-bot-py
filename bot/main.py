@@ -3,10 +3,10 @@ import logging
 import discord
 from discord.ext import commands
 
-from bot.config import get_discord_token, get_stock_api_keys, COMMAND_PREFIX
+from bot.config import COMMAND_PREFIX, get_discord_token, get_stock_api_keys
+from bot.services.stock_api import StockAPIClient
 from bot.state.muted import MutedState
 from bot.state.watch import WatchState
-from bot.services.stock_api import StockAPIClient
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)

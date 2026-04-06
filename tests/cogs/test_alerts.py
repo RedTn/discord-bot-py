@@ -1,8 +1,10 @@
-import pytest
 from unittest.mock import AsyncMock, MagicMock
+
+import pytest
+
 from bot.cogs.alerts import AlertsCog, parse_mention
-from bot.state.watch import WatchState
 from bot.state.muted import MutedState
+from bot.state.watch import WatchState
 
 
 class TestParseMention:

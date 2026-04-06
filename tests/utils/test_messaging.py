@@ -1,7 +1,9 @@
-import pytest
 from unittest.mock import AsyncMock, MagicMock
-from bot.utils.messaging import send_message, send_to_channel
+
+import pytest
+
 from bot.state.muted import MutedState
+from bot.utils.messaging import send_message, send_to_channel
 
 
 class TestSendMessage:

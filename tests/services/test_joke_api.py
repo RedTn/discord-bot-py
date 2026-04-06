@@ -1,7 +1,9 @@
 import re
+
 import pytest
 from aioresponses import aioresponses
-from bot.services.joke_api import fetch_random_joke, fetch_dark_joke
+
+from bot.services.joke_api import fetch_dark_joke, fetch_random_joke
 
 DARK_JOKE_URL = re.compile(r"^https://v2\.jokeapi\.dev/joke/Dark.*$")
 
